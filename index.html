@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yi Lin | Mathematics · Georgia Southern University</title>
+<meta name="description" content="Yi Lin, Professor of Mathematics at Georgia Southern University. Research in symplectic geometry, Lie group actions, and Riemannian foliations. Publications, recent talks, and expository writings.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23245ba5' stroke-width='2.3' transform='rotate(-32 24 24)'%3E%3Cellipse cx='24' cy='24' rx='22' ry='13'/%3E%3Cellipse cx='24' cy='24' rx='22' ry='7'/%3E%3Cellipse cx='24' cy='24' rx='13' ry='18'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root{--ink:#112940;--text:#263a4d;--dim:#516579;--line:#d9e2ea;--blue:#165aa1;--light:#f2f7fc;--serif:Georgia,"Times New Roman",serif;--sans:"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--text);font:1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #529ce7;outline-offset:5px;border-radius:2px}
+::selection{background:#d4eafe}
+a,button{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.21em}
+button,input{font:inherit}
+button{cursor:pointer;border:none;padding:0;background:transparent}
+svg{display:block;flex:none}
+h1,h2,h3,p,figure,ul,ol{margin:0;padding:0}
+h1,h2,h3,.brand{font-family:var(--serif);font-weight:400;color:var(--ink);line-height:1.13}
+h1{font-size:clamp(4.7rem,7.2vw,6.55rem);letter-spacing:-.055em;line-height:1}
+h2{font-size:clamp(2.1rem,3.3vw,2.9rem);letter-spacing:-.037em}
+h3{font-size:1.39rem;line-height:1.31;letter-spacing:-.012em}
+.wrap{max-width:1160px;width:86%;margin:auto}
+.skip{position:absolute;top:-120px;left:4%;background:white;padding:12px;z-index:5}
+.skip:focus{top:8px}
+header{border-bottom:1px solid var(--line)}
+.bar,.brand,nav,.contact,.contact a,.heading,.links,.tools,.filters,.foot,.expand,.caption,.reset{display:flex;align-items:center}
+.bar,.heading,.tools,.foot{justify-content:space-between;gap:1.75rem}
+.bar{min-height:82px}
+.brand{font-size:1.86rem;letter-spacing:-.04em;gap:.7rem;white-space:nowrap}
+.brand:hover,nav a:hover{text-decoration:none}
+nav{gap:clamp(1.6rem,3vw,3rem);font-size:1rem}
+nav a{display:block;position:relative;padding:.5rem 0;color:var(--text)}
+nav a[aria-current],nav a:hover{color:var(--blue)}
+nav a::after,.filters button::after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--blue);transform:scaleX(0);transition:transform .16s}
+nav a[aria-current]::after,nav a:hover::after,.filters [aria-pressed=true]::after{transform:scaleX(1)}
+.intro{display:grid;grid-template-columns:1.45fr 1fr;column-gap:4%;align-items:center;padding:clamp(2.5rem,3.7vw,3.8rem) 0 2.6rem}
+.affiliation{font-size:1.24rem;letter-spacing:-.017em;margin-top:.85rem;line-height:1.5;color:var(--blue)}
+.bio{font-size:1.1rem;line-height:1.64;letter-spacing:-.007em;max-width:65ch}
+.bio p{margin-top:1.25rem}
+.contact{margin-top:1.52rem;flex-wrap:wrap;gap:.65rem 0;font-size:1rem;letter-spacing:-.008em}
+.contact a{gap:.54rem}
+.contact a+a{margin-left:1.2rem;padding-left:1.2rem;border-left:1px solid #cbd6e0;line-height:1.2}
+.art{min-width:0;width:100%;max-width:410px;margin:auto}
+canvas{width:100%;height:auto;aspect-ratio:1.30;display:block;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+canvas:active{cursor:grabbing}
+.caption{margin-top:.5rem;justify-content:center;gap:.55rem;color:var(--dim);font:italic 1.075rem/1.4 var(--serif)}
+.reset{flex:none;color:var(--blue);border-radius:50%;justify-content:center;width:32px;height:32px;border:1px solid var(--line)}
+.reset:hover,.reset:focus-visible{background:var(--light)}
+section+section{border-top:1px solid var(--line);padding:2.7rem 0 3.6rem}
+section{scroll-margin-top:1.25rem}
+.tools{margin-top:1.25rem;border-bottom:1px solid #cbd6e1;gap:1rem}
+.filters{gap:1.85rem;font-size:1rem}
+.filters button{position:relative;color:var(--dim);padding:.55rem 0 1.02rem}
+.filters button::after{bottom:-1px}
+.filters [aria-pressed=true],.filters button:hover{color:var(--blue)}
+.search{border:1px solid #cdd8e2;border-radius:6px;display:flex;align-items:center;gap:.67rem;padding:.52rem .85rem;color:var(--dim);font-size:1rem}
+.search:focus-within{outline:2px solid var(--blue);outline-offset:2px}
+.search input{outline:0;border:0;background:none;padding:0;min-width:0;width:14rem;color:var(--ink);line-height:1.5}
+.search input::placeholder{color:#617286}
+.count{font-size:.9375rem;color:var(--dim);padding-bottom:.49rem}
+ol,ul{list-style:none}
+#papers li{display:grid;grid-template-columns:6.8rem 1fr auto;gap:1.6rem;align-items:start;border-bottom:1px solid var(--line);padding:1.55rem 0}
+.year{color:var(--blue);font-size:1.01rem;padding-top:.11rem;font-variant-numeric:tabular-nums}
+#papers p{font-size:1rem;color:var(--dim);margin-top:.33rem}
+.dot{padding:0 .2em;color:#648099}
+.links{font-size:.94rem;gap:.5rem}
+.links a,.expand{border:1px solid #bdcfdf;border-radius:5px;padding:.18rem .7rem}
+.links a:hover,.expand:hover{background:var(--light);border-color:#799ec3;text-decoration:none}
+.over{text-decoration:overline}
+.expand{margin:1.85rem auto 0;padding:.52rem 1.12rem;gap:.63rem;font-size:1rem}
+.expand[aria-expanded=true] svg{transform:rotate(180deg)}
+.empty{padding:2rem 0;color:var(--dim)}
+.empty button{text-decoration:underline;text-underline-offset:3px}
+.venues{margin-top:1.3rem}
+.venues li{display:grid;grid-template-columns:6.8rem minmax(0,1fr);gap:1.6rem;align-items:start;padding:1.45rem 0;border-top:1px solid var(--line)}
+.venues li:last-child{padding-bottom:0}
+.venues time{color:var(--blue);font-size:1rem;line-height:1.55;padding-top:.12rem;font-variant-numeric:tabular-nums}
+.venues p{color:var(--dim);font-size:1rem;margin-top:.38rem;line-height:1.55}
+.forthcoming{display:grid;grid-template-columns:6.8rem minmax(0,1fr);gap:1.6rem;margin-top:1.3rem;padding-top:1.45rem;border-top:1px solid var(--line)}
+.forthcoming h3{font:1rem/1.55 var(--sans);color:var(--blue);letter-spacing:normal;padding-top:.12rem}
+.notes li{font:1.39rem/1.31 var(--serif);letter-spacing:-.012em;color:var(--ink)}
+.notes li+li{margin-top:.95rem}
+.notes p{font:1rem/1.55 var(--sans);letter-spacing:normal;color:var(--dim);margin-top:.38rem;text-wrap:pretty}
+footer{border-top:1px solid var(--line)}
+.foot{font-size:.94rem;color:var(--dim);padding:1.65rem 0 2.25rem}
+@media (max-width:1100px){
+ .wrap{width:89%}.intro{grid-template-columns:1.36fr 1fr;gap:2%}.bio{font-size:1.04rem}.affiliation{font-size:1.15rem}
+ .contact a+a{margin-left:.8rem;padding-left:.8rem}
+ #papers li{grid-template-columns:5.7rem 1fr auto;gap:1rem}
+}
+@media(max-width:880px){
+ .wrap{width:90%}.bar{gap:1rem}nav{gap:1.3rem;font-size:.945rem}.brand{font-size:1.6rem;gap:.4rem}
+ .intro{grid-template-columns:1.45fr 1fr}
+ .caption{font-size:.95rem}.contact{display:grid}.contact a+a{border:0;margin:0;padding:0}
+ .venues li,.forthcoming{gap:1rem}
+ #papers li{grid-template-columns:5.5rem 1fr;gap:.65rem 1rem}.links{grid-column:2}
+}
+@media(max-width:740px){
+ .wrap{width:89%}.bar{display:block;padding:1.2rem 0 0}.brand{width:max-content;font-size:1.72rem;gap:.55rem}
+ nav{gap:.78rem;justify-content:space-between;margin-top:.72rem;flex-wrap:wrap}
+ nav a{padding:.5rem 0 .8rem}.intro{display:flex;flex-direction:column;align-items:stretch;padding:2rem 0 2.4rem}
+ .caption{margin-top:.1rem}
+ h1{font-size:4.45rem}.affiliation{font-size:1.125rem;margin-top:.68rem}
+ .bio{font-size:1.0625rem}.bio p{margin-top:1rem}.contact{display:flex;margin-top:1.25rem;font-size:1rem}
+ .contact a+a{border-left:1px solid #cbd6e0;margin-left:.95rem;padding-left:.95rem}
+ section+section{padding:2.25rem 0 2.65rem}.heading{align-items:stretch;flex-direction:column;gap:1.15rem}
+ .search input{width:100%}.count{display:none}.tools{margin-top:.8rem}.filters{gap:1.45rem}
+ .filters button{padding:.55rem 0 .8rem}
+ #papers li{display:flex;flex-direction:column;padding:1.22rem 0 1.4rem;gap:.35rem}
+ h3{font-size:1.31rem}.year{font-size:.96rem;padding:0}
+ #papers p{margin-top:.45rem;line-height:1.55}.links{margin-top:.4rem}
+ .links a{padding:.3rem .85rem}
+ .venues li{display:flex;flex-direction:column;gap:.35rem;padding:1.25rem 0}
+ .forthcoming{display:block;padding-top:1.15rem}
+ .forthcoming h3{margin-bottom:.62rem;padding:0}
+ .notes li{font-size:1.31rem}
+ .foot{flex-wrap:wrap;gap:.55rem}
+}
+@media(max-width:510px){
+ nav{gap:.45rem;font-size:.905rem}.contact{display:grid}.contact a+a{border:0;margin:0;padding:0}
+ .filters{gap:1.2rem;font-size:.945rem}
+}
+@media(max-width:395px){nav{font-size:.875rem;gap:.35rem}.filters{gap:1rem}}
+@media(max-width:366px){nav{display:grid;grid-template-columns:1fr 1.35fr;gap:0 1rem;font-size:1rem}nav a{padding:.39rem 0;width:max-content}.bar{padding-bottom:.6rem}}
+.portrait{position:relative;display:grid;place-items:center;aspect-ratio:1;align-self:center;width:100%;max-width:450px;justify-self:end}
+.portrait img{width:73%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 31%;border-radius:50%;display:block;position:relative;box-shadow:0 0 0 6px white}
+.orbits{position:absolute;width:105%;opacity:.59}
+#writing{padding-top:2.7rem;padding-bottom:2.7rem}
+.tori{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6%;max-width:960px;margin:1.65rem auto 0}
+.tori:has(figure[hidden]){margin-top:0}
+.trace .pause,.trace.running .play{display:none}
+.trace.running .pause{display:block}
+@media(max-width:690px){.tori{grid-template-columns:1fr;gap:1.8rem}.art{max-width:370px}}
+@media(max-width:355px){.caption{font-size:.91rem;gap:.35rem}}
+@media (max-width:740px){
+ .intro{display:grid;grid-template-columns:1fr 33%;gap:0 .7rem}
+ .intro-text{display:contents}.portrait{grid-area:1/2}.name-block{grid-area:1/1}
+ .intro .bio,.intro .contact{grid-column:1/-1}
+ .intro .affiliation{font-size:1rem;line-height:1.4;text-wrap:balance}
+ .intro h1{font-size:clamp(3.5rem,10vw,4.2rem)}
+ #writing{padding:2.25rem 0 2.65rem}
+}
+@media (max-width:380px){.contact{font-size:.94rem}}
+.career{grid-column:1/-1;margin-top:1.45rem}
+.career summary{cursor:pointer;list-style:none;font-size:1rem;color:var(--blue);display:flex;gap:.65rem;align-items:center;width:fit-content;padding:.25rem 0}
+.career summary::-webkit-details-marker{display:none}
+.career summary::before{content:"";width:.54rem;height:.54rem;margin:0 .42rem .19rem .22rem;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg)}
+.career[open] summary::before{transform:rotate(225deg);margin-top:.34rem;margin-bottom:0}
+.career summary:hover{text-decoration:underline;text-underline-offset:.21em}
+.history{display:grid;grid-template-columns:1fr 1.25fr;gap:3.5%;margin:1.3rem 0 .55rem;padding:1.65rem 2rem;background:#f4f8fc;border-radius:6px}
+.history dl{display:grid;grid-template-columns:max-content 1fr;gap:.7rem 1.25rem;font-size:1rem;line-height:1.5;margin:1rem 0 0}
+.history dt{font-variant-numeric:tabular-nums;color:var(--dim)}.history dd{margin:0}
+.history small{display:block;color:var(--dim);font-size:.93rem}
+@media(max-width:940px){.history{grid-template-columns:1fr;gap:1.7rem;padding:1.4rem}.history dl{grid-template-columns:6.4rem 1fr}}
+@media(max-width:510px){.history{padding:1.25rem 1rem}.history dl{display:block}.history dt{margin-top:.82rem;font-size:.94rem}.career{margin-top:1rem}.portrait img{box-shadow:0 0 0 2px white}}
+@media print{
+ nav,.heading .search,.tools,.expand,.links,.foot,.reset,.empty,.skip{display:none!important}
+ #papers li[hidden]{display:grid!important}#papers li,.venues li,section:not(#publications){break-inside:avoid}
+ #papers li{padding:.6rem 0;grid-template-columns:5rem 1fr}
+ h3{font-size:1.05rem}#papers p{font-size:.9rem}
+ .intro{padding:1rem 0}.wrap{width:100%}
+}
+</style>
+</head>
+<body id="about">
+<a class="skip" href="#publications">Skip to publications</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#about" aria-label="Yi Lin, home">
+      <svg width="43" height="43" viewBox="0 0 48 48" aria-hidden="true">
+        <g fill="none" stroke="#14579a" stroke-width="1.55" transform="rotate(-33 24 24)">
+          <ellipse cx="24" cy="24" rx="22" ry="13"/>
+          <ellipse cx="24" cy="24" rx="21" ry="12" transform="rotate(21 24 24)"/>
+          <ellipse cx="24" cy="24" rx="19" ry="12" transform="rotate(49 24 24)"/>
+          <ellipse cx="24" cy="24" rx="17" ry="12" transform="rotate(84 24 24)"/>
+          <ellipse cx="24" cy="24" rx="22" ry="6" stroke="#128383"/>
+        </g>
+      </svg>
+      Yi Lin
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about" aria-current="location">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#talks">Recent talks</a>
+      <a href="#writing">Expository writings</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <!-- BIOGRAPHY -->
+  <section class="intro" aria-labelledby="name">
+    <div class="intro-text">
+      <div class="name-block">
+      <h1 id="name">Yi Lin</h1>
+      <p class="affiliation">Professor of Mathematics, Georgia Southern University</p>
+      </div>
+      <div class="bio">
+        <p>I am a mathematician specializing in differential geometry and topology. I was trained in equivariant symplectic geometry during my Ph.D. studies, and my curiosity later led me to work in generalized complex geometry, odd-dimensional symplectic and contact geometry, and Riemannian foliations.</p>
+        <p>My current research focuses on Kähler geometry in connection with irrational polytopes.</p>
+      </div>
+      <div class="contact">
+        <a href="mailto:yilin@georgiasouthern.edu"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>yilin@georgiasouthern.edu</a>
+        <a href="https://scholar.google.com/citations?user=C1MC5kMAAAAJ&amp;hl=en"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 9 12 3.8 22.5 9 12 14.2zM5.5 11.1v5.45a10.3 10.3 0 0 0 13 0V11.1M22.4 9v7"/></svg>Google Scholar</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <svg class="orbits" aria-hidden="true" viewBox="0 0 480 450" fill="none" stroke-width=".8">
+        <defs><linearGradient id="ink"><stop stop-color="#5289bf"/><stop offset="1" stop-color="#4eaaa2"/></linearGradient></defs>
+        <g stroke="url(#ink)">
+          <ellipse cx="240" cy="225" rx="226.00" ry="145.00" transform="rotate(-32.00 240 225)"/>
+          <ellipse cx="240" cy="225" rx="224.55" ry="147.65" transform="rotate(-28.60 240 225)"/>
+          <ellipse cx="240" cy="225" rx="223.10" ry="150.30" transform="rotate(-25.20 240 225)"/>
+          <ellipse cx="240" cy="225" rx="221.65" ry="152.95" transform="rotate(-21.80 240 225)"/>
+          <ellipse cx="240" cy="225" rx="220.20" ry="155.60" transform="rotate(-18.40 240 225)"/>
+          <ellipse cx="240" cy="225" rx="218.75" ry="158.25" transform="rotate(-15.00 240 225)"/>
+          <ellipse cx="240" cy="225" rx="217.30" ry="160.90" transform="rotate(-11.60 240 225)"/>
+          <ellipse cx="240" cy="225" rx="215.85" ry="163.55" transform="rotate(-8.20 240 225)"/>
+          <ellipse cx="240" cy="225" rx="214.40" ry="166.20" transform="rotate(-4.80 240 225)"/>
+          <ellipse cx="240" cy="225" rx="212.95" ry="168.85" transform="rotate(-1.40 240 225)"/>
+          <ellipse cx="240" cy="225" rx="211.50" ry="171.50" transform="rotate(2.00 240 225)"/>
+          <ellipse cx="240" cy="225" rx="210.05" ry="174.15" transform="rotate(5.40 240 225)"/>
+          <ellipse cx="240" cy="225" rx="208.60" ry="176.80" transform="rotate(8.80 240 225)"/>
+          <ellipse cx="240" cy="225" rx="207.15" ry="179.45" transform="rotate(12.20 240 225)"/>
+          <ellipse cx="240" cy="225" rx="205.70" ry="182.10" transform="rotate(15.60 240 225)"/>
+          <ellipse cx="240" cy="225" rx="204.25" ry="184.75" transform="rotate(19.00 240 225)"/>
+          <ellipse cx="240" cy="225" rx="202.80" ry="187.40" transform="rotate(22.40 240 225)"/>
+          <ellipse cx="240" cy="225" rx="201.35" ry="190.05" transform="rotate(25.80 240 225)"/>
+          <ellipse cx="240" cy="225" rx="199.90" ry="192.70" transform="rotate(29.20 240 225)"/>
+        </g>
+      </svg>
+      <img width="1136" height="1536" src="yi-lin.webp" alt="Yi Lin" fetchpriority="high">
+    </div>
+    <!-- EDUCATION AND APPOINTMENTS -->
+    <details class="career">
+      <summary>Education and appointments</summary>
+      <div class="history">
+        <div>
+          <h3>Education</h3>
+          <dl>
+            <dt>2004</dt><dd><a href="https://pi.math.cornell.edu/m/People/PhD/2004Aug/linyi.html">Ph.D. in Mathematics</a>, Cornell University<small>Doctoral advisor · Reyer Sjamaar</small></dd>
+            <dt>1997</dt><dd>M.S. in Mathematics, Sichuan University<small>Master’s advisor · An-Min Li</small></dd>
+            <dt>1994</dt><dd>B.S. in Mathematics, Sichuan University</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Academic appointments</h3>
+          <dl>
+            <dt>2008–present</dt><dd>Georgia Southern University<small>Professor since 2019</small></dd>
+            <dt>2005–2008</dt><dd>Postdoctoral Fellow, University of Toronto</dd>
+            <dt>2004–2005</dt><dd>Visiting Assistant Professor, University of Illinois at Urbana-Champaign</dd>
+          </dl>
+        </div>
+      </div>
+    </details>
+  </section>
+  <section id="publications" aria-labelledby="publications-title">
+    <div class="heading">
+      <h2 id="publications-title">Publications</h2>
+      <label class="search" hidden>
+        <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="10" cy="10" r="7.25"/><path d="m15.5 15.5 6 6"/></svg>
+        <input type="search" placeholder="Search papers" aria-label="Search by title, author, journal, year, or identifier" autocomplete="off">
+      </label>
+    </div>
+    <div class="tools" hidden>
+      <div class="filters" role="group" aria-label="Filter publications">
+        <button data-kind="all" aria-pressed="true">All papers</button>
+        <button data-kind="article" aria-pressed="false">Journal articles</button>
+        <button data-kind="preprint" aria-pressed="false">Preprints</button>
+      </div>
+      <span class="count" role="status"></span>
+    </div>
+    <!-- PUBLICATION LIST. Add a paper by copying one entire li block here.
+         Use class="article" for published and forthcoming papers, or class="preprint". -->
+    <ol id="papers" role="list">
+      <li class="article">
+        <span class="year">In press</span>
+        <div>
+          <h3>Equivariant Morse theory for Lie algebra actions on Riemannian foliations</h3>
+          <p>Yi Lin and Zuoqin Wang <span class="dot">·</span> <cite>Transactions of the American Mathematical Society</cite></p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1090/tran/9901">DOI</a> <a href="https://arxiv.org/abs/2401.01338">arXiv</a></div>
+      </li>
+
+      <li class="preprint">
+        <span class="year">2026</span>
+        <div>
+          <h3>Descent of basic forms to quotients by locally free Lie group actions</h3>
+          <p>Yi Lin <span class="dot">·</span> Preprint</p>
+        </div>
+        <div class="links"><a href="https://arxiv.org/abs/2605.01891">arXiv</a></div>
+      </li>
+
+      <li class="preprint">
+        <span class="year">2026</span>
+        <div>
+          <h3>A transverse averaging operator and the cohomology of homogeneous quotients by non-closed subgroups</h3>
+          <p>Yi Lin <span class="dot">·</span> Preprint</p>
+        </div>
+        <div class="links"><a href="https://arxiv.org/abs/2604.17619">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2024</span>
+        <div>
+          <h3>Riemannian foliations and quasifolds</h3>
+          <p>Yi Lin and David Miyamoto <span class="dot">·</span> <cite>Mathematische Zeitschrift</cite> 308, Art. 49</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1007/s00209-024-03595-5">DOI</a> <a href="https://arxiv.org/abs/2309.15166">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2024</span>
+        <div>
+          <h3>Riemannian foliations and geometric quantization</h3>
+          <p>Yi Lin, Yiannis Loizides, Reyer Sjamaar, and Yanli Song <span class="dot">·</span> <cite>Journal of Geometry and Physics</cite> 198, 105133</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1016/j.geomphys.2024.105133">DOI</a> <a href="https://arxiv.org/abs/2209.13766">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2023</span>
+        <div>
+          <h3>Symplectic reduction and a Darboux–Moser–Weinstein theorem for Lie algebroids</h3>
+          <p>Yi Lin, Yiannis Loizides, Reyer Sjamaar, and Yanli Song <span class="dot">·</span> <cite>Pure and Applied Mathematics Quarterly</cite> 19, 2067–2131</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.4310/PAMQ.2023.v19.n4.a13">DOI</a> <a href="https://arxiv.org/abs/2211.13288">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2023</span>
+        <div>
+          <h3>Basic Kirwan injectivity and its applications</h3>
+          <p>Yi Lin and Xiangdong Yang <span class="dot">·</span> <cite>The Quarterly Journal of Mathematics</cite> 74, 639–657</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1093/qmath/haac038">DOI</a> <a href="https://arxiv.org/abs/1902.06187">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2022</span>
+        <div>
+          <h3>Log symplectic manifolds and [Q, R] = 0</h3>
+          <p>Yi Lin, Yiannis Loizides, Reyer Sjamaar, and Yanli Song <span class="dot">·</span> <cite>International Mathematics Research Notices</cite> 2022, no. 18, 14034–14066</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1093/imrn/rnab140">DOI</a> <a href="https://arxiv.org/abs/2008.12728">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2021</span>
+        <div>
+          <h3>A Thom isomorphism in foliated de Rham theory</h3>
+          <p>Yi Lin and Reyer Sjamaar <span class="dot">·</span> <cite>Indagationes Mathematicae</cite> 32, 121–150</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1016/j.indag.2020.10.003">DOI</a> <a href="https://arxiv.org/abs/2001.11848">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2020</span>
+        <div>
+          <h3>Cohomological localization for transverse Lie algebra actions on Riemannian foliations</h3>
+          <p>Yi Lin and Reyer Sjamaar <span class="dot">·</span> <cite>Journal of Geometry and Physics</cite> 158, 103887</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1016/j.geomphys.2020.103887">DOI</a> <a href="https://arxiv.org/abs/1806.01908">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2019</span>
+        <div>
+          <h3>Kirwan surjectivity for the equivariant Dolbeault cohomology</h3>
+          <p>Yi Lin <span class="dot">·</span> <cite>Journal of Geometry and Physics</cite> 144, 43–53</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1016/j.geomphys.2019.05.005">DOI</a> <a href="https://arxiv.org/abs/1810.06140">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2019</span>
+        <div>
+          <h3>Convexity properties of presymplectic moment maps</h3>
+          <p>Yi Lin and Reyer Sjamaar <span class="dot">·</span> <cite>Journal of Symplectic Geometry</cite> 17, 1159–1200</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.4310/JSG.2019.v17.n4.a6">DOI</a> <a href="https://arxiv.org/abs/1706.00520">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2019</span>
+        <div>
+          <h3>Equivariant formality of Hamiltonian transversely symplectic foliations</h3>
+          <p>Yi Lin and Xiangdong Yang <span class="dot">·</span> <cite>Pacific Journal of Mathematics</cite> 298, 59–82</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.2140/pjm.2019.298.59">DOI</a> <a href="https://arxiv.org/abs/1609.00774">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2018</span>
+        <div>
+          <h3>Hodge theory on transversely symplectic foliations</h3>
+          <p>Yi Lin <span class="dot">·</span> <cite>The Quarterly Journal of Mathematics</cite> 69, 585–609</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1093/qmath/hax051">DOI</a> <a href="https://arxiv.org/abs/1609.00773">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2015</span>
+        <div>
+          <h3>Log-concavity and symplectic flows</h3>
+          <p>Yi Lin and Álvaro Pelayo <span class="dot">·</span> <cite>Mathematical Research Letters</cite> 22, 501–527</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.4310/MRL.2015.v22.n2.a9">DOI</a> <a href="https://arxiv.org/abs/1207.1335">arXiv</a></div>
+      </li>
+
+      <li class="preprint">
+        <span class="year">2013</span>
+        <div>
+          <h3>Lefschetz contact manifolds and odd dimensional symplectic geometry</h3>
+          <p>Yi Lin <span class="dot">·</span> Preprint</p>
+        </div>
+        <div class="links"><a href="https://arxiv.org/abs/1311.1431">arXiv</a></div>
+      </li>
+
+      <li class="preprint">
+        <span class="year">2011</span>
+        <div>
+          <h3>Symplectic harmonic theory and the Federer–Fleming deformation theorem</h3>
+          <p>Yi Lin <span class="dot">·</span> Preprint</p>
+        </div>
+        <div class="links"><a href="https://arxiv.org/abs/1112.2442">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2011</span>
+        <div>
+          <h3>Non-Kähler symplectic manifolds with toric symmetries</h3>
+          <p>Yi Lin and Álvaro Pelayo <span class="dot">·</span> <cite>The Quarterly Journal of Mathematics</cite> 62, 103–114</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1093/qmath/hap024">DOI</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2010</span>
+        <div>
+          <h3>Topology of generalized complex quotients</h3>
+          <p>Thomas Baird and Yi Lin <span class="dot">·</span> <cite>Journal of Geometry and Physics</cite> 60, 1539–1557</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1016/j.geomphys.2010.05.002">DOI</a> <a href="https://arxiv.org/abs/0802.1341">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2010</span>
+        <div>
+          <h3>Generalized complex Hamiltonian torus actions: examples and constraints</h3>
+          <p>Thomas Baird and Yi Lin <span class="dot">·</span> <cite>Journal of the London Mathematical Society</cite> 81, 573–588</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1112/jlms/jdp079">DOI</a> <a href="https://arxiv.org/abs/0904.1178">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2008</span>
+        <div>
+          <h3>The equivariant cohomology theory of twisted generalized complex manifolds</h3>
+          <p>Yi Lin <span class="dot">·</span> <cite>Communications in Mathematical Physics</cite> 281, 469–497</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1007/s00220-008-0482-9">DOI</a> <a href="https://arxiv.org/abs/0704.2804">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2008</span>
+        <div>
+          <h3>The log-concavity conjecture for the Duistermaat–Heckman measure revisited</h3>
+          <p>Yi Lin <span class="dot">·</span> <cite>International Mathematics Research Notices</cite> 2008, rnn027</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1093/imrn/rnn027">DOI</a> <a href="https://arxiv.org/abs/math/0703297">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2007</span>
+        <div>
+          <h3>The generalized geometry, equivariant <span class="over">∂</span>∂-lemma, and torus actions</h3>
+          <p>Yi Lin <span class="dot">·</span> <cite>Journal of Geometry and Physics</cite> 57, 1842–1860</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1016/j.geomphys.2007.03.004">DOI</a> <a href="https://arxiv.org/abs/math/0607401">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2007</span>
+        <div>
+          <h3>Examples of non-Kähler Hamiltonian circle manifolds with the strong Lefschetz property</h3>
+          <p>Yi Lin <span class="dot">·</span> <cite>Advances in Mathematics</cite> 208, 699–709</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1016/j.aim.2006.03.011">DOI</a> <a href="https://arxiv.org/abs/math/0408345">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2006</span>
+        <div>
+          <h3>Symmetries in generalized Kähler geometry</h3>
+          <p>Yi Lin and Susan Tolman <span class="dot">·</span> <cite>Communications in Mathematical Physics</cite> 268, 199–222</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.1007/s00220-006-0096-z">DOI</a> <a href="https://arxiv.org/abs/math/0509069">arXiv</a></div>
+      </li>
+
+      <li class="preprint">
+        <span class="year">2005</span>
+        <div>
+          <h3>Reduction of twisted generalized Kähler structure</h3>
+          <p>Yi Lin and Susan Tolman <span class="dot">·</span> Preprint</p>
+        </div>
+        <div class="links"><a href="https://arxiv.org/abs/math/0510010">arXiv</a></div>
+      </li>
+
+      <li class="article">
+        <span class="year">2004</span>
+        <div>
+          <h3>Equivariant symplectic Hodge theory and the <i>d</i><sub>G</sub>δ-lemma</h3>
+          <p>Yi Lin and Reyer Sjamaar <span class="dot">·</span> <cite>Journal of Symplectic Geometry</cite> 2, 267–278</p>
+        </div>
+        <div class="links"><a href="https://doi.org/10.4310/JSG.2004.v2.n2.a5">DOI</a> <a href="https://arxiv.org/abs/math/0310048">arXiv</a></div>
+      </li>
+    </ol>
+    <p class="empty" hidden>No matching papers. <button>Clear search and filters</button></p>
+    <button hidden class="expand" aria-expanded="false" aria-controls="papers"><span>Show all papers</span><svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m4 7 6 6 6-6"/></svg></button>
+  </section>
+  <!-- RECENT TALKS -->
+  <section id="talks" aria-labelledby="talks-title">
+    <h2 id="talks-title">Recent talks</h2>
+    <ol role="list" class="venues">
+      <li>
+        <time datetime="2026-07">July 2026</time>
+        <div>
+          <h3>Transverse Geometry and the de Rham Cohomology of Non-Hausdorff Homogeneous Spaces</h3>
+          <p><span>Geometry and Topology Seminar</span> <span class="dot">·</span> Sichuan University <span class="dot">·</span> Chengdu, China</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2026-06">June 2026</time>
+        <div>
+          <h3>Transverse Geometry and the de Rham Cohomology of Non-Hausdorff Homogeneous Spaces</h3>
+          <p><a href="https://its.westlake.edu.cn/info/1305/4069.htm">Geometry Seminar</a> <span class="dot">·</span> Westlake University <span class="dot">·</span> Hangzhou, China</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2026-05">May 2026</time>
+        <div>
+          <h3>Transverse Geometry and the de Rham Cohomology of Non-Hausdorff Homogeneous Spaces</h3>
+          <p><span>Kraków Topology Seminar</span> <span class="dot">·</span> Jagiellonian University <span class="dot">·</span> Kraków, Poland</p>
+        </div>
+      </li>
+      <li>
+        <time datetime="2025-03">March 2025</time>
+        <div>
+          <h3>Riemannian Foliations and Quasifolds</h3>
+          <p><a href="https://sites.google.com/view/gonefishing2025/home">Poisson Gone Fishing</a> <span class="dot">·</span> Washington University in St. Louis <span class="dot">·</span> St. Louis, MO, USA</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+  <!-- EXPOSITORY WRITINGS. Move each finished note out of the To appear
+       list and link its title to the final PDF when it is ready. -->
+  <section id="writing" aria-labelledby="writing-title">
+    <h2 id="writing-title">Expository writings</h2>
+    <div class="forthcoming">
+      <h3 id="writing-status">To appear</h3>
+      <ul class="notes" role="list" aria-labelledby="writing-status">
+        <li>Lecture notes on Riemannian foliations
+          <p>Based on lectures I gave at the University of Science and Technology of China and at Sichuan University’s Summer School in Geometry and Topology.</p>
+        </li>
+        <li>Notes on Sasakian geometry</li>
+        <li>Nilmanifolds and nilpotent Lie foliations</li>
+      </ul>
+    </div>
+    <div class="tori">
+      <figure class="art" data-plot="circles" hidden>
+        <canvas width="1300" height="1000" role="img" aria-label="A family of Villarceau circles foliating a torus. Drag horizontally or use the arrow keys to rotate. Press Home to reset." tabindex="0"></canvas>
+        <figcaption class="caption">Villarceau circles on a torus
+          <button class="reset" aria-label="Rotate the Villarceau circles" title="Rotate the Villarceau circles"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M21 9a9 9 0 1 0-.2 6M21 3v6h-6"/></svg></button>
+        </figcaption>
+      </figure>
+      <figure class="art" data-plot="flow" hidden>
+        <canvas width="1300" height="1000" role="img" aria-label="A finite segment of one dense orbit on a torus. The two angles advance at rates 1 and √2. Drag horizontally or use the arrow keys to rotate. Press Home to reset." tabindex="0"></canvas>
+        <figcaption class="caption">Irrational flow of slope √2
+          <button class="reset trace" type="button" aria-label="Trace the orbit" title="Trace the orbit">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="play" d="M6 3.8 20 12 6 20.2Z"/><path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z"/></svg>
+          </button>
+          <button class="reset" aria-label="Rotate the irrational flow" title="Rotate the irrational flow"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M21 9a9 9 0 1 0-.2 6M21 3v6h-6"/></svg></button>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <span>Yi Lin &nbsp;·&nbsp; Georgia Southern University</span>
+    <a href="#about">Back to top</a>
+  </div>
+</footer>
+
+<script>
+// The bibliography itself is static HTML, so it also works offline and in print.
+(() => {
+  const $ = s => document.querySelector(s);
+  const list = [...document.querySelectorAll('#papers li')];
+  const tabs = [...document.querySelectorAll('.filters button')];
+  const input = $('.search input'), more = $('.expand');
+  const clean = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9α-ω∂]+/g,' ').trim();
+  const index = list.map(p=>clean(p.textContent+' '+[...p.querySelectorAll('a')].map(a=>a.href).join(' ')));
+  let current='all', expanded=false;
+  const limit=5;
+  function show() {
+    const words = clean(input.value).split(' ');
+    const hits = list.filter((p,i)=>(current==='all'||p.classList.contains(current)) && words.every(word=>index[i].includes(word)));
+    const short = current==='all' && !input.value.trim() && hits.length>limit;
+    const visible = short && !expanded ? hits.slice(0,limit) : hits;
+    list.forEach(p=>p.hidden=!visible.includes(p));
+    tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.kind===current)));
+    $('.empty').hidden=hits.length>0;
+    $('.count').textContent= (visible.length<hits.length ? visible.length+' of ' : '') + hits.length + (hits.length===1?' paper':' papers');
+    more.hidden=!short;
+    more.setAttribute('aria-expanded',String(expanded));
+    more.querySelector('span').textContent=expanded?'Show fewer papers':'Show all '+hits.length+' papers';
+  }
+  input.addEventListener('input',()=>{expanded=false;show()});
+  tabs.forEach(b=>b.addEventListener('click',()=>{current=b.dataset.kind;expanded=false;show()}));
+  $('.empty button').addEventListener('click',()=>{current='all';expanded=false;input.value='';show();input.focus()});
+  more.addEventListener('click',()=>{
+    expanded=!expanded;
+    show();
+    if (!expanded) $('#publications').scrollIntoView();
+    else { const first=list[limit];first.tabIndex=-1;first.focus({preventScroll:true}); }
+  });
+  $('.tools').hidden=false;$('.search').hidden=false;show();
+  const nav=[...document.querySelectorAll('nav a')];
+  function highlight(){
+    const current=nav.find(a=>a.hash===location.hash)||nav[0];
+    nav.forEach(a=>a===current?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
+  }
+  window.addEventListener('hashchange',highlight);highlight();
+})();
+</script>
+<script>
+// Two foliations on the same ring torus. The angles u and v run around
+// the large circle and a meridian respectively, both modulo 2π.
+document.querySelectorAll('.art[data-plot]').forEach(art => {
+  const canvas=art.querySelector('canvas'), ctx=canvas.getContext('2d');
+  if(!ctx) return;
+  const flow=art.dataset.plot==='flow', trace=art.querySelector('.trace');
+  const {cos,sin,PI,sqrt}=Math, tau=2*PI, r=.44, a=sqrt(1-r*r);
+  const defaults=[.61,-.345];
+  let [pitch,roll]=defaults, frame=0, playing=false, previousTime=0;
+  const steps=240, total=steps*38, lead=Math.floor(steps*1.10);
+  let end=total;
+  // Each point stores x,y,z and the two normal components used for shading.
+  function orbitPoint(j){
+    const t=(j-total)*tau/steps;
+    const u=t-1.62, v=Math.SQRT2*t+.68, rho=1+r*cos(v);
+    return [rho*cos(u),rho*sin(u),r*sin(v),cos(v)*sin(u),sin(v)];
+  }
+  function leaf(i){
+    const s=tau*i/108;
+    return Array.from({length:steps+1},(_,j)=>{
+      const t=tau*j/steps, u=a*cos(t), v=r+sin(t);
+      const x=u*cos(s)-v*sin(s), y=u*sin(s)+v*cos(s);
+      return [x,y,r*cos(t),sin(t)*y/(1+r*sin(t)),cos(t)];
+    });
+  }
+  const lines=flow?[Array.from({length:total+1},(_,j)=>orbitPoint(j))]
+                  :Array.from({length:108},(_,i)=>leaf(i));
+  const inks=flow ? ['#1a456c','#2259a0','#116b97','#0c817b','#0a777f','#124d88','#132d62']
+                  : ['#153880','#1265b9','#057f99','#109793','#1c6ab7','#2348a4','#324886','#153880'];
+  function render(){
+    const w=canvas.width,h=canvas.height;
+    const cp=cos(pitch),sp=sin(pitch),cr=cos(roll),sr=sin(roll);
+    const scale=Math.min((w*.471)/(sqrt(cr*cr+sr*sr*sp*sp)+r),(h*.468)/(sqrt(sr*sr+cr*cr*sp*sp)+r));
+    ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,w,h);
+    ctx.translate(w/2,h/2);ctx.rotate(roll);
+    ctx.lineCap='round';ctx.lineJoin='round';
+    const grad=ctx.createLinearGradient(-w*.42,-h*.32,w*.46,h*.35);
+    inks.forEach((c,j)=>grad.addColorStop(j/(inks.length-1),c));
+    const layers=Array.from({length:5},()=>new Path2D());
+    const last=flow?Math.round(end):steps;
+    let tip;
+    for(const points of lines){
+      let prev=-1,px,py;
+      for(let j=0;j<points.length;j++){
+        const [x,y,z,ny,nz]=points[j];
+        const X=scale*x,Y=scale*(-y*sp-z*cp),front=(nz*sp-ny*cp)>0;
+        const tail=flow && j>last-lead;
+        const layer=j>last ? 0 : front ? (tail?4:3) : (tail?2:1);
+        if(j===last)tip=[X,Y,front];
+        if(layer!==prev)layers[layer].moveTo(j?px:X,j?py:Y);
+        layers[layer].lineTo(X,Y);
+        prev=layer;px=X;py=Y;
+      }
+    }
+    const weights=flow?[.94,1.14,2.42,1.7,3.0]:[0,.83,0,1.22,0];
+    const opacity=flow?[.10,.28,.58,.95,1]:[0,.23,0,.89,0];
+    for(let i=0;i<layers.length;i++){
+      if(!weights[i])continue;
+      ctx.globalAlpha=opacity[i];ctx.lineWidth=weights[i]*w/510;
+      ctx.strokeStyle=(i===2||i===4)?'#cf5a21':grad;
+      ctx.stroke(layers[i]);
+    }
+    if(flow){
+      ctx.globalAlpha=tip[2]?1:.65;
+      ctx.beginPath();ctx.arc(tip[0],tip[1],5*w/510,0,tau);
+      ctx.fillStyle='#bf491b';ctx.fill();
+      ctx.lineWidth=1.5*w/510;ctx.strokeStyle='#fff';ctx.stroke();
+    }
+    ctx.globalAlpha=1;
+  }
+  function update(){
+    pitch=Math.max(-1.5,Math.min(1.5,pitch));
+    if(!frame)frame=requestAnimationFrame(draw);
+  }
+  function setPlayback(next){
+    playing=next;previousTime=0;
+    trace.classList.toggle('running',playing);
+    trace.title=playing?'Pause the orbit':end<total?'Resume the orbit':'Trace the orbit';
+    trace.setAttribute('aria-label',trace.title);
+  }
+  function draw(now){
+    frame=0;
+    if(playing){
+      if(previousTime)end=Math.min(total,end+Math.min(now-previousTime,70)*total/18000);
+      previousTime=now;
+      if(end>=total)setPlayback(false);
+    }
+    render();
+    if(playing)update();
+  }
+  if(trace)trace.addEventListener('click',()=>{
+    if(end>=total)end=0;
+    setPlayback(!playing);update();
+  });
+  let drag,step=0;
+  canvas.addEventListener('pointerdown',e=>{
+    if(e.button!==0)return;
+    drag=[e.clientX,e.clientY,pitch,roll,e.pointerId];canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener('pointermove',e=>{
+    if(!drag||drag[4]!==e.pointerId)return;
+    roll=drag[3]+(e.clientX-drag[0])*.008;
+    pitch=drag[2]+(e.clientY-drag[1])*.008;update();
+  });
+  canvas.addEventListener('lostpointercapture',()=>{drag=null});
+  canvas.addEventListener('keydown',e=>{
+    if(e.key==='Home'){
+      [pitch,roll]=defaults;step=0;end=total;if(trace)setPlayback(false);
+    }else if(e.key==='ArrowLeft')roll-=.12;
+    else if(e.key==='ArrowRight')roll+=.12;
+    else if(e.key==='ArrowUp')pitch-=.1;
+    else if(e.key==='ArrowDown')pitch+=.1;
+    else return;
+    e.preventDefault();update();
+  });
+  const views=[defaults,[1.31,-.17],[.26,.26],[.75,.55]];
+  art.querySelector('.reset:not(.trace)').addEventListener('click',()=>{
+    step=(step+1)%views.length;[pitch,roll]=views[step];update();
+  });
+  render();art.hidden=false;
+});
+</script>
+</body>
+</html>
